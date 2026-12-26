@@ -23,7 +23,7 @@ You need Python 3.10 with Tkinter, an Oracle database, and the Oracle Client lib
 
 Python 3.10 is the newest version with a prebuilt `cx_Oracle`, for Windows and Linux. It has had no security fixes since October 2026, so use it only for this app. macOS has no prebuilt package.
 
-1. Create the tables, sequences and triggers in your database. The SQL is in [db_structures](db_structures), between notes and Python code.
+1. Create the tables, sequences and triggers in your database. The SQL is in [db_structures](db_structures), between notes and Python code. Then insert your own row into the table `admin`, because the app has no form for the first login. It stores the password as plain text, so use one that you use nowhere else.
 2. Write your own user, password and address into `cx_Oracle.connect(...)` in the function `Database` of `main.py`.
 3. Install the packages and start the app in the project folder, because it opens its images by relative path:
 
