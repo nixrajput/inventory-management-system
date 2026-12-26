@@ -1,0 +1,4 @@
+# Needs Python 3.10 or older: cx_Oracle has no prebuilt package for newer versions.
+cx_Oracle==8.3.0
+fpdf==1.7.2
+tkcalendar==1.6.1
